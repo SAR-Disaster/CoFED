@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccdepth-local"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "rasterio", "numba"]
+
+[project.scripts]
+ccdepth-local = "ccdepth_local.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ccdepth_local*"]
+
+[tool.setuptools.package-data]
+ccdepth_local = ["defaults.json"]

@@ -1,0 +1,9 @@
+{
+  "runtime": {
+    "mask": "/data/flood_support.tif",
+    "dem": "/data/dem.tif",
+    "output_dir": "/outputs/depth",
+    "solver_backend": "numba_parallel",
+    "threads": 4
+  }
+}
